@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply font-body text-black bg-white antialiased min-h-screen;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-8 py-3 bg-black text-white text-xs uppercase tracking-luxury font-medium transition-all duration-300 hover:bg-gray-800 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center px-8 py-3 border border-black text-black text-xs uppercase tracking-luxury font-medium transition-all duration-300 hover:bg-black hover:text-white;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center px-4 py-2 text-black text-xs uppercase tracking-wide transition-colors hover:text-gray-muted;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-3 border border-gray-border bg-white text-sm focus:outline-none focus:border-black transition-colors;
+  }
+
+  .section-title {
+    @apply font-heading text-3xl md:text-4xl font-light tracking-wide text-center;
+  }
+
+  .product-card {
+    @apply cursor-pointer;
+  }
+
+  .luxury-link {
+    @apply text-xs uppercase tracking-luxury hover:opacity-70 transition-opacity;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f5f5f5;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #999;
+}
